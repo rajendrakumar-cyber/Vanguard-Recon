@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-recon-bg: #0a0a0b;
+  --color-recon-card: #141417;
+  --color-recon-border: #27272a;
+  --color-recon-accent: #3b82f6;
+  --color-recon-success: #10b981;
+  --color-recon-warning: #f59e0b;
+  --color-recon-error: #ef4444;
+  --color-recon-muted: #71717a;
+}
+
+@layer base {
+  body {
+    @apply bg-recon-bg text-zinc-100 font-sans antialiased;
+  }
+}
+
+.terminal-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.terminal-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.terminal-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-recon-border rounded-full;
+}
+
+.terminal-scrollbar::-webkit-scrollbar-thumb:hover {
+  @apply bg-recon-muted;
+}
